@@ -9,3 +9,7 @@
          3. [Autostart on boot](https://github.com/pkrll/Raspy/wiki/Getting-started#autostart-server-on-boot)
          4. [Example](https://github.com/pkrll/Raspy/wiki/Getting-started#example)
 3. [Configurations](https://github.com/pkrll/Raspy/wiki/Configurations)
+4. [Enabling HTTPs](https://github.com/pkrll/Raspy/wiki/Enabling-HTTPs)
+   1. [Example](https://github.com/pkrll/Raspy/wiki/Enabling-HTTPs#example)
+      1. [Generate certificates](https://github.com/pkrll/Raspy/wiki/Enabling-HTTPs#generate-certificates)
+      2. [Add the certificate](https://github.com/pkrll/Raspy/wiki/Enabling-HTTPs#add-the-certificate)
