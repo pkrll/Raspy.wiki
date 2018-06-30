@@ -8,7 +8,7 @@ Below follows a guide on how to generate certificates using Certbot and Let's en
 
 First make sure you have [Certbot](https://certbot.eff.org) and *Let's encrypt* installed, and the ports ``80`` and ``443`` forwarded to ``5000`` and ``5443`` (or, if overridden, the custom ports you've used).
 
-Navigate to the folder ``raspbot`` in the project directory and run the following command.
+Navigate to the folder ``raspbot`` in the project directory and run the following command (**NOTE:** Remember to change *example.com* to your URL):
 
 ```bash
 $ certbot certonly --webroot -w ./dist -d example.com --config-dir ~/.certbot/config --logs-dir ~/.certbot/logs --work-dir ~/.certbot/work
@@ -18,7 +18,7 @@ Follow the instructions, and wait for it finish.
 
 ### Add the certificate
 
-If you're using the default [configurations](https://github.com/pkrll/Raspy/wiki/Configurations), you can now symlink the certificate to the folder ``config/.sslcert`` in the folder ``raspbot/raspbot``:
+If you're using the default [configurations](https://github.com/pkrll/Raspy/wiki/Configurations), you can now symlink the certificate to the folder ``config/.sslcert`` in the folder ``raspbot/raspbot`` (**NOTE:** Remember to change *example.com* to your URL):
 
 ```bash
 $ cd /path/to/raspbot
