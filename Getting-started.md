@@ -1,5 +1,3 @@
-# Getting started
-
 Before installing Raspbot, please ensure that the following prerequisites are met:
 
 **Required:**
