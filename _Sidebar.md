@@ -8,3 +8,4 @@
          2. [Stop the server with PM2](https://github.com/pkrll/Raspy/wiki/Getting-started#stop-the-server-with-pm2)
          3. [Autostart on boot](https://github.com/pkrll/Raspy/wiki/Getting-started#autostart-server-on-boot)
          4. [Example](https://github.com/pkrll/Raspy/wiki/Getting-started#example)
+3. [Configurations](https://github.com/pkrll/Raspy/wiki/Configurations)
