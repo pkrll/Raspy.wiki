@@ -1,1 +1,1 @@
-Welcome to the Raspy wiki!
+**RaspBot is a lightweight REST API server, designed for the Raspberry Pi, as well as a client web application that let's you control your device with ease.**
