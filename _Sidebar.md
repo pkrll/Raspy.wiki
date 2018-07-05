@@ -13,3 +13,4 @@
    1. [Example](https://github.com/pkrll/Raspy/wiki/Enabling-HTTPs#example)
       1. [Generate certificates](https://github.com/pkrll/Raspy/wiki/Enabling-HTTPs#generate-certificates)
       2. [Add the certificate](https://github.com/pkrll/Raspy/wiki/Enabling-HTTPs#add-the-certificate)
+5. [Reboot and shutdown](https://github.com/pkrll/Raspy/wiki/Reboot-and-shutdown)
